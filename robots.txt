@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mignacioecheverriaroa-developer.github.io/marcelo-andrades-web/sitemap.xml

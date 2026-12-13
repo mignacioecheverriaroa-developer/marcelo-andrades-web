@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marcelo Andrades</title>
+<meta name="claude:search" content="Sitio web corporativo de una empresa de ingeniería electromecánica dedicada al arriendo y reparación en terreno de generadores, especializada en continuidad energética: grupos electrógenos, motores diésel y transferencias automáticas. Presenta servicios, especialidad, capacidades de ingeniería, proceso de trabajo, sectores atendidos, preguntas frecuentes y un formulario que arma un mensaje de WhatsApp. Diseño industrial en negro y amarillo, con logo de monograma y una ilustración de un grupo electrógeno diésel.">
+<meta name="description" content="Marcelo Andrades, arriendo y reparaciones en terreno. Electromecánica y continuidad energética. Mantención, reparación y puesta en marcha de grupos electrógenos, motores diésel y tableros de transferencia automática en Chile.">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://mignacioecheverriaroa-developer.github.io/marcelo-andrades-web/">
+<link rel="icon" type="image/png" href="logo-ma.png">
+<link rel="apple-touch-icon" href="logo-ma.png">
+<meta name="robots" content="index, follow">
+<meta property="og:url" content="https://mignacioecheverriaroa-developer.github.io/marcelo-andrades-web/">
+<meta property="og:image" content="https://mignacioecheverriaroa-developer.github.io/marcelo-andrades-web/img/patio-generadores.jpg">
+<meta property="og:site_name" content="Marcelo Andrades">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CL">
+<meta property="og:title" content="Marcelo Andrades · Arriendo y reparaciones en terreno">
+<meta property="og:description" content="Continuidad energética: grupos electrógenos, motores diésel y transferencia automática.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Marcelo Andrades","slogan":"Arriendo y reparaciones en terreno","parentOrganization":{"@type":"Organization","name":"Smart Grid Group"},"description":"Mantención, reparación y puesta en marcha de grupos electrógenos y motores diésel.","url":"https://mignacioecheverriaroa-developer.github.io/marcelo-andrades-web/","logo":"https://mignacioecheverriaroa-developer.github.io/marcelo-andrades-web/logo-full.png","image":"https://mignacioecheverriaroa-developer.github.io/marcelo-andrades-web/img/patio-generadores.jpg","areaServed":"CL","knowsAbout":["Grupos electrógenos","Motores diésel","Tableros de transferencia automática"],"makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Arriendo de grupos electrógenos"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Reparación de generadores y motores diésel en terreno"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Mantención de grupos electrógenos"}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0a0a0a);
+--ink:light-dark(#111111,#f2f2f2);
+--mute:light-dark(#4a4a4a,#b5b5b5);
+--blue:#111111;
+--blue2:#000000;
+--soft:light-dark(#f6f4ea,#161616);
+--line:light-dark(#e2dfd2,#2a2a2a);
+--cu:#f3d213;--cu2:#f3d213;
+--gold:light-dark(#8a7200,#f3d213);
+--card:light-dark(#ffffff,#111111)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
+img,svg{max-width:100%}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:700;line-height:1.05;margin:0}
+h1{font-size:clamp(38px,5.4vw,60px)}
+h2{font-size:clamp(32px,4vw,48px);margin-bottom:14px}
+h3{font-size:24px;margin-bottom:6px}
+p{margin:0 0 12px}
+a{color:inherit}
+.band{padding-block:clamp(48px,7vw,96px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.lead{font-size:clamp(17px,1.6vw,20px);max-width:60ch}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:6px;font-weight:600;text-decoration:none;border:2px solid transparent;cursor:pointer;font:600 17px Barlow,sans-serif}
+.btn.cu{background:var(--cu);color:#111}.btn.cu:hover{background:#ffe03a}
+.btn.ghost{border-color:rgba(255,255,255,.55);color:#fff}.btn.ghost:hover{background:rgba(255,255,255,.1)}
+:focus-visible{outline:3px solid var(--cu2);outline-offset:3px}
+
+/* nav */
+header{position:sticky;top:0;z-index:20;background:var(--blue2);color:#fff;padding-inline:max(5vw,16px)}
+header .in{display:flex;align-items:center;gap:20px;min-height:68px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.brand b{font:700 22px/1 "Barlow Condensed",sans-serif;display:block}
+.brand small{font-size:13px;opacity:.8;display:block;line-height:1.3}
+@media(max-width:480px){header .brand small{display:none}}
+nav{display:flex;gap:22px}
+nav a{text-decoration:none;font-weight:500;opacity:.9;position:relative}nav a:hover,nav a.on{opacity:1;color:var(--cu2)}
+header.sh{box-shadow:0 4px 18px rgba(0,0,0,.25)}
+.sgg{background:var(--soft)}
+.sgg-h{max-width:760px}
+.sgg .tag{color:light-dark(#111,var(--cu));background:var(--cu);border-color:var(--cu);color:#111}
+.std{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:34px}
+.std div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:26px;position:relative;overflow:hidden}
+.std div::after{content:"";position:absolute;right:-30px;top:-30px;width:90px;height:90px;border-radius:50%;background:var(--cu);opacity:.18}
+.std svg{color:var(--gold);margin-bottom:12px}
+.std ul{margin:10px 0 0;padding-left:18px;color:var(--mute)}
+.std li{margin-bottom:6px}
+@media(max-width:900px){.std{grid-template-columns:minmax(0,1fr)}}
+.urg{background:var(--cu);color:#111;padding:clamp(36px,5vw,64px) max(5vw,16px);position:relative}
+.urg::after{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;background:repeating-linear-gradient(-45deg,#111 0 14px,var(--cu) 14px 28px)}
+.urg .in{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+.urg h2{margin-bottom:8px}.urg p{margin:0;max-width:60ch;font-size:18px}
+.btn.dk{background:#111;color:#fff}.btn.dk:hover{background:#000;transform:translateY(-2px)}
+.btn.ol{border-color:#111;color:#111}.btn.ol:hover{background:rgba(0,0,0,.08)}
+.mbar{display:none}
+@media(max-width:700px){.mbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px max(12px,env(safe-area-inset-left)) calc(10px + env(safe-area-inset-bottom));background:rgba(0,0,0,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}.mbar .btn{justify-content:center;padding:0 10px}.wa{display:none!important}body{padding-bottom:72px}}
+.faq{max-width:860px}
+.faq details{border-top:1px solid var(--line);padding:6px 0}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:56px;font-weight:600;font-size:18px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:700 28px/1 "Barlow Condensed",sans-serif;color:var(--gold);flex:none}
+.faq details[open] summary::after{content:"–"}
+.faq p{color:var(--mute);margin:0 0 14px}
+#mbtn{display:none;background:none;border:0;color:#fff;width:44px;height:44px;cursor:pointer}
+@media(max-width:860px){
+ nav{display:none;position:absolute;left:0;right:0;top:68px;background:var(--blue2);flex-direction:column;gap:0;padding:8px max(5vw,16px) 16px}
+ nav.open{display:flex}nav a{padding:12px 0;border-top:1px solid rgba(255,255,255,.12)}
+ #mbtn{display:block}header .btn{display:none}}
+
+/* hero */
+.hero{position:relative;color:#fff;background:#0a0a0a;overflow:hidden;min-height:min(92vh,860px);display:flex;align-items:flex-end;margin-top:-68px;padding-top:68px}
+.hbg{position:absolute;inset:0}
+.hbg img{width:100%;height:100%;object-fit:cover;display:block;animation:kb 26s ease-out both}
+.hbg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.92) 0%,rgba(0,0,0,.75) 45%,rgba(0,0,0,.25) 100%),linear-gradient(0deg,rgba(0,0,0,.85) 0%,rgba(0,0,0,0) 45%)}
+@keyframes kb{from{transform:scale(1.12)}to{transform:scale(1)}}
+.hin{position:relative;width:100%;max-width:1240px;margin:0 auto;padding:clamp(40px,7vw,96px) max(5vw,16px) clamp(28px,4vw,48px)}
+.hcopy{max-width:680px}
+.hero h1{font-size:clamp(40px,6vw,72px);line-height:1}
+.hero .mark{width:96px;height:auto;display:block;margin-bottom:22px;border-radius:12px;box-shadow:0 10px 40px rgba(0,0,0,.5)}
+.hero p.lead{color:#d8d8d8;margin:20px 0 28px}
+.tag{color:var(--cu);display:inline-block;background:rgba(243,210,19,.1);border:1px solid rgba(243,210,19,.55);padding:5px 14px;border-radius:99px;font-size:14px;margin-bottom:18px;font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.hfacts{list-style:none;margin:clamp(36px,6vw,72px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid rgba(255,255,255,.2)}
+.hfacts li{padding:20px 20px 0 0}
+.hfacts li+li{padding-left:20px;border-left:1px solid rgba(255,255,255,.2)}
+.hfacts b{display:block;font:700 26px/1 "Barlow Condensed",sans-serif;color:var(--cu);margin-bottom:6px}
+.hfacts span{color:#cfcfcf;font-size:15px}
+@media(max-width:700px){.hbg::after{background:linear-gradient(0deg,rgba(0,0,0,.95),rgba(0,0,0,.7))}.hfacts{grid-template-columns:minmax(0,1fr)}.hfacts li+li{padding-left:0;border-left:0;border-top:1px solid rgba(255,255,255,.15)}.hfacts li{padding:14px 0}.hero{min-height:0}}
+header{background:rgba(0,0,0,.55);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);transition:background .25s}
+header.sh{background:rgba(0,0,0,.92)}
+.btn{transition:transform .15s,background .15s,box-shadow .15s}
+.btn.cu:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(243,210,19,.35)}
+.btn.ghost:hover{transform:translateY(-2px)}
+
+/* strip */
+.strip{background:var(--cu);color:#111;padding-block:22px;position:relative}
+.strip::before{content:"";position:absolute;left:0;right:0;top:0;height:8px;background:repeating-linear-gradient(-45deg,#111 0 14px,var(--cu) 14px 28px)}
+.strip .in div{font-weight:600}
+.strip .in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.strip div{display:flex;gap:10px;align-items:center;font-weight:500}
+.strip svg{flex:none;color:#111}
+@media(max-width:860px){.strip .in{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* services */
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:34px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:26px}
+.svc svg{color:var(--gold);margin-bottom:14px}
+.svc p{color:var(--mute);margin:0}
+.svc.main{background:var(--blue);color:#fff;border-color:var(--blue);display:flex;flex-direction:column}
+.svc.main p{color:#cfcfcf}
+.svc.main ul{margin:16px 0 0;padding-left:18px;color:#cfcfcf}
+.svc.main svg{color:var(--cu)}
+.svc{transition:transform .2s,box-shadow .2s,border-color .2s;overflow:hidden}
+.svc:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.12);border-color:var(--cu)}
+.svc.main{grid-row:span 2;padding-top:0}
+.svc.main>img{display:block;max-width:none;width:calc(100% + 52px);margin:0 -26px 22px;height:200px;object-fit:cover}
+.svc.ph{padding:0}
+.svc.ph img{display:block;width:100%;height:170px;object-fit:cover;transition:transform .5s}
+.svc.ph:hover img{transform:scale(1.05)}
+.svc.ph>div{padding:22px 26px 26px}
+@media(min-width:961px){.grid>.svc:last-child{grid-column:1/-1;display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:20px;align-items:center}.grid>.svc:last-child svg{margin:0;grid-row:span 2}.grid>.svc:last-child h3{margin:0}}
+.svc.main li{margin-bottom:6px}
+@media(max-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.grid{grid-template-columns:minmax(0,1fr)}.svc.main{grid-row:auto}}
+
+/* specialty */
+.spec{background:var(--soft)}
+.pband{margin-bottom:clamp(32px,5vw,56px)}
+.pf{margin:0;position:relative;border-radius:14px;overflow:hidden;aspect-ratio:21/8;background:#111}
+.pf img{width:100%;height:100%;object-fit:cover;display:block}
+.pf figcaption{position:absolute;left:0;right:0;bottom:0;padding:clamp(18px,3vw,36px);color:#fff;font:700 clamp(22px,3vw,36px)/1.1 "Barlow Condensed",sans-serif;background:linear-gradient(0deg,rgba(0,0,0,.85),rgba(0,0,0,0));max-width:100%}
+@media(max-width:600px){.pf{aspect-ratio:4/3}}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px);align-items:start}
+.box{background:var(--card);border-radius:10px;padding:28px;border:1px solid var(--line)}
+.box h3{display:flex;align-items:center;gap:10px}
+.box ul{list-style:none;margin:14px 0 0;padding:0}
+.box li{padding:10px 0;border-top:1px solid var(--line);display:flex;gap:10px}
+.box li::before{content:"";flex:none;width:8px;height:8px;margin-top:9px;border-radius:2px;background:var(--cu);outline:1px solid #111}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:34px;counter-reset:s}
+.step{position:relative;padding:0 16px 0 0}
+.step .dot{width:46px;height:46px;border-radius:50%;background:var(--cu);color:#111;display:grid;place-items:center;font:700 22px "Barlow Condensed",sans-serif;position:relative;z-index:1}
+.step::after{content:"";position:absolute;top:22px;left:46px;right:0;height:2px;background:var(--line)}
+.step:last-child::after{display:none}
+.step h3{margin-top:14px;font-size:22px}
+.step p{color:var(--mute);font-size:16px}
+@media(max-width:900px){.steps{grid-template-columns:minmax(0,1fr);gap:18px}
+ .step{display:grid;grid-template-columns:46px minmax(0,1fr);column-gap:16px;padding:0}
+ .step h3{margin-top:8px}.step p{grid-column:2}
+ .step::after{top:46px;left:22px;width:2px;height:calc(100% - 28px);right:auto}}
+
+/* sectors */
+.sect{background:var(--blue2);color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.chips span{border:1px solid rgba(255,255,255,.25);border-radius:8px;padding:14px 18px;font-weight:600;font-size:18px;background:rgba(255,255,255,.04)}
+.sect p.lead{color:#c9c9c9}
+
+/* why */
+.why{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:30px}
+.why div{border-top:4px solid var(--cu);padding-top:16px}
+.why p{color:var(--mute);margin:0}
+@media(max-width:900px){.why{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.why{grid-template-columns:minmax(0,1fr)}}
+.eng-s{background:#0b0b0b;color:#f2f2f2;position:relative;overflow:hidden}
+.eng-s::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,11,.9),rgba(11,11,11,.97)),url(img/sala-maquinas.jpg) center/cover}
+.eng-s .in{position:relative}
+.eng-s .lead,.eng-s .refs,.eng-s .eng p{color:#bdbdbd!important}
+.eng-s .refs b{color:#fff}
+.eng-s .eng,.eng-s .eng div{border-color:#2a2a2a}
+.eng-s .eng b{color:var(--cu)}
+.eng{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:32px;border-top:1px solid var(--line)}
+.eng div{padding:24px 24px 24px 0;border-bottom:1px solid var(--line)}
+.eng b{display:block;font:700 22px/1.1 "Barlow Condensed",sans-serif;margin-bottom:8px}
+
+.eng p{color:var(--mute);margin:0;font-size:16px}
+.refs{margin-top:22px;font-size:15px;color:var(--mute)}
+.refs b{color:var(--ink)}
+@media(max-width:900px){.eng{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.eng{grid-template-columns:minmax(0,1fr)}}
+.note{font-size:14px;color:var(--mute);margin-top:22px}
+
+/* contact */
+.contact{background:var(--soft)}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+label{display:block;font-weight:600;font-size:15px;margin-bottom:6px}
+input,select,textarea{width:100%;font:16px Barlow,sans-serif;padding:12px 14px;min-height:48px;border-radius:6px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+textarea{min-height:120px;resize:vertical}
+.full{grid-column:1/-1}
+@media(max-width:560px){form{grid-template-columns:minmax(0,1fr)}}
+.info{list-style:none;padding:0;margin:20px 0 0}
+.info li{display:flex;gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.info svg{flex:none;color:var(--gold)}
+.info b{display:block}
+.ph{color:var(--mute)}
+#out{display:none;margin-top:6px;padding:14px;border-radius:6px;background:var(--card);border:1px solid var(--line)}
+#out.on{display:block}
+
+footer{background:var(--blue2);color:#bdbdbd;padding-block:34px;font-size:15px}
+footer .in{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
+footer .brand{margin:0;color:#fff}
+footer .dev{flex-basis:100%;padding-top:16px;border-top:1px solid rgba(255,255,255,.15);font-size:14px}
+footer .dev b{color:#fff}
+.wa{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#1fa855;color:#fff;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="in">
+  <a class="brand" href="#inicio" aria-label="Marcelo Andrades, inicio">
+   <img src="logo-ma.png" width="38" height="46" alt="" style="border-radius:6px">
+   <span><b>Marcelo Andrades</b><small>Arriendo y reparaciones en terreno</small></span>
+  </a>
+  <nav id="nav">
+   <a href="#servicios">Servicios</a>
+   <a href="#proceso">Proceso</a>
+   <a href="#sectores">Sectores</a>
+   <a href="#ingenieria">Ingeniería</a>
+   <a href="#estandares">Estándares</a>
+   <a href="#contacto">Contacto</a>
+  </nav>
+  <a class="btn cu" href="#contacto">Cotizar</a>
+  <button id="mbtn" aria-label="Abrir menú" aria-expanded="false"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+ </div>
+</header>
+
+<section class="hero" id="inicio">
+ <div class="hbg" aria-hidden="true"><img src="img/sala-maquinas.jpg" alt=""></div>
+ <div class="hin">
+  <div class="hcopy">
+   <img class="mark" src="logo-full.png" width="120" height="193" alt="Logo Marcelo Andrades">
+   <span class="tag">Arriendo y reparaciones en terreno</span>
+   <h1>Energía continua para operaciones que no pueden detenerse</h1>
+   <p class="lead">Ingeniería en continuidad energética: arriendo de grupos electrógenos, reparación de motores diésel y generadores en su faena, y transferencia automática. Respaldo eléctrico con pruebas medidas y documentadas.</p>
+   <div class="cta">
+    <a class="btn cu" href="#contacto">Solicitar cotización <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a class="btn ghost" href="#servicios">Ver servicios</a>
+   </div>
+  </div>
+  <ul class="hfacts">
+   <li><b>Arriendo</b><span>Grupos electrógenos con instalación en terreno</span></li>
+   <li><b>Reparación</b><span>Motores diésel, alternadores y tableros</span></li>
+   <li><b>Ingeniería</b><span>Dimensionamiento, ATS y pruebas con carga</span></li>
+  </ul>
+ </div>
+</section>
+
+<div class="strip band" style="padding-block:22px">
+ <div class="in">
+  <div><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Generadores y motores diésel</div>
+  <div><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>Atención de emergencias</div>
+  <div><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg>Pruebas documentadas</div>
+  <div><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Taller y terreno</div>
+ </div>
+</div>
+
+<section class="band" id="servicios">
+ <div class="in">
+  <h2>Servicios</h2>
+  <p class="lead" style="color:var(--mute)">Cubrimos el ciclo completo del equipo: desde el diagnóstico de la falla hasta la puesta en marcha y la mantención programada.</p>
+  <div class="grid" id="svcs"></div>
+ </div>
+</section>
+
+<section class="band spec" id="especialidad">
+ <div class="in pband"><figure class="pf"><img src="img/central-electrica.jpg" alt="Subestación y central eléctrica" loading="lazy"><figcaption>Cuando la red falla, el respaldo debe partir, transferir y sostener la carga.</figcaption></figure></div>
+ <div class="in">
+  <h2>Especialistas en continuidad energética</h2>
+  <p class="lead" style="color:var(--mute);margin-bottom:30px">Cuando falla la red, el grupo electrógeno tiene que partir, transferir y sostener la carga. Nos ocupamos de que cada parte de esa cadena responda.</p>
+  <div class="two">
+   <div class="box">
+    <h3><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/></svg>Motores diésel</h3>
+    <ul id="dcl"></ul>
+   </div>
+   <div class="box">
+    <h3><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Generadores y respaldo eléctrico</h3>
+    <ul id="gnl"></ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band eng-s" id="ingenieria">
+ <div class="in">
+  <h2>Ingeniería de respaldo eléctrico</h2>
+  <p class="lead" style="color:var(--mute)">Más allá de la mantención: analizamos la instalación completa para que el respaldo responda en el tiempo, con la potencia y la calidad de energía que su carga necesita.</p>
+  <div class="eng" id="caps"></div>
+  <p class="refs"><b>Referencias de trabajo:</b> ISO 8528 para grupos electrógenos, normativa eléctrica vigente en Chile (SEC) y especificaciones de cada fabricante.</p>
+ </div>
+</section>
+
+<section class="urg">
+ <div class="in">
+  <div><h2>¿Se cortó la energía o su generador no parte?</h2><p>Coordinamos un generador en arriendo o una reparación en terreno. Cuéntenos su caso y le respondemos con una propuesta.</p></div>
+  <div class="cta"><a class="btn dk" href="#contacto">Pedir atención ahora</a><a class="btn ol" id="wa2" href="https://wa.me/56955555555">Escribir por WhatsApp</a></div>
+ </div>
+</section>
+
+<section class="band" id="proceso">
+ <div class="in">
+  <h2>Cómo trabajamos</h2>
+  <p class="lead" style="color:var(--mute)">Un proceso claro, con informe en cada etapa, para que sepa exactamente qué se hizo en su equipo.</p>
+  <div class="steps" id="steps"></div>
+ </div>
+</section>
+
+<section class="band sect" id="sectores">
+ <div class="in">
+  <h2>Sectores que atendemos</h2>
+  <p class="lead">Donde un corte de energía significa producción, datos o vidas en riesgo.</p>
+  <div class="chips" id="chips"></div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="in">
+  <h2>Por qué elegirnos</h2>
+  <div class="why" id="why"></div>
+ </div>
+</section>
+
+<section class="band sgg" id="estandares">
+ <div class="in">
+  <div class="sgg-h">
+   <span class="tag">Miembro de Smart Grid Group</span>
+   <h2>Estándares de grupo: calidad, conducta y medio ambiente</h2>
+   <p class="lead">Como parte de Smart Grid Group, cada trabajo sigue los mismos compromisos del grupo, desde la cotización hasta la disposición final de cada residuo.</p>
+  </div>
+  <div class="std" id="std"></div>
+ </div>
+</section>
+
+<section class="band" id="preguntas">
+ <div class="in">
+  <h2>Preguntas frecuentes</h2>
+  <div class="faq" id="faq"></div>
+ </div>
+</section>
+
+<section class="band contact" id="contacto">
+ <div class="in two">
+  <div>
+   <h2>Solicite una cotización</h2>
+   <p class="lead" style="color:var(--mute)">Cuéntenos el equipo y la falla. Respondemos con una evaluación y los próximos pasos.</p>
+   <ul class="info">
+    <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span><b>Teléfono y WhatsApp</b><span class="ph">+56 9 5555 5555</span></span></li>
+    <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg><span><b>Correo</b><span class="ph">contacto@ejemplo.cl</span></span></li>
+    <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span><b>Ubicación</b><span class="ph">Ciudad, Región, Chile</span></span></li>
+    <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg><span><b>Horario</b><span class="ph">Lunes a viernes, 08:30 a 18:30</span></span></li>
+   </ul>
+   <p class="note">Datos de contacto de ejemplo, pendientes de confirmar.</p>
+  </div>
+  <div class="box">
+   <form id="f" novalidate>
+    <div><label for="n">Nombre</label><input id="n" required autocomplete="name"></div>
+    <div><label for="e">Empresa</label><input id="e" autocomplete="organization"></div>
+    <div><label for="t">Teléfono</label><input id="t" type="tel" autocomplete="tel"></div>
+    <div><label for="q">Equipo</label>
+     <select id="q"><option>Arriendo de generador</option><option>Reparación en terreno</option><option>Grupo electrógeno diésel</option><option>Motor diésel</option><option>Tablero de transferencia</option><option>Plan de mantención</option><option>Otro equipo</option></select></div>
+    <div class="full"><label for="m">Describa la falla o el servicio</label><textarea id="m" required placeholder="Ej.: grupo electrógeno de 100 kVA que no parte en automático"></textarea></div>
+    <div class="full"><button class="btn cu" type="submit" style="width:100%;justify-content:center">Preparar mensaje por WhatsApp</button></div>
+   </form>
+   <div id="out" role="status"></div>
+  </div>
+ </div>
+</section>
+
+<footer class="band" style="padding-block:34px">
+ <div class="in">
+  <span class="brand"><img src="logo-full.png" width="110" height="177" alt="Marcelo Andrades, arriendo y reparaciones en terreno"></span>
+  <span>Arriendo y reparaciones en terreno<br>Grupos electrógenos · Motores diésel · Continuidad energética<br>Miembro de <b style="color:#fff">Smart Grid Group</b></span>
+  <span>© <span id="yr">2026</span> Marcelo Andrades</span>
+  <span class="dev">Fotografías: Unsplash (Abhijeet Gaikwad, Krzysztof Kowalik, Nopparuj Lamaikul, Sten Rademaker, Toolmash Expo), licencia de uso libre.<br>Sitio web y logo: desarrollo y creación de <b>AndesCode Chile</b>, empresa de Smart Grid Group</span>
+ </div>
+</footer>
+
+<div class="mbar" role="navigation" aria-label="Contacto rápido"><a class="btn cu" href="#contacto">Cotizar</a><a class="btn ghost" id="wa3" href="https://wa.me/56955555555">WhatsApp</a></div>
+<a class="wa" id="wa" href="https://wa.me/56955555555" aria-label="Escribir por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.4 13.4 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zM12 0a12 12 0 0 0-10.3 18L0 24l6.2-1.6A12 12 0 1 0 12 0z"/></svg></a>
+
+<script>
+{
+const nav=document.getElementById('nav'),mb=document.getElementById('mbtn');
+const WA='56955555555'; // número provisional: reemplazar por el real
+const I={
+ coil:'<path d="M4 12c0-3 2-3 2 0s2 3 2 0 2-3 2 0 2 3 2 0 2-3 2 0 2 3 2 0 2-3 2 0"/>',
+ gear:'<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.9 1.2V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-2.9-1.2l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.7 1.7 0 0 0 3 15H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.2-2.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.7 1.7 0 0 0 9 4.6V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 2.9 1.2l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1A1.7 1.7 0 0 0 20.6 9H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>',
+ meter:'<path d="M3 18a9 9 0 0 1 18 0"/><path d="M12 18l4-6"/>',
+ shield:'<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/>',
+ truck:'<rect x="1" y="6" width="14" height="10"/><path d="M15 10h4l3 3v3h-7z"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/>',
+ bolt:'<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>'};
+const ic=(k,s=34)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${I[k]}</svg>`;
+
+document.getElementById('svcs').innerHTML=
+ `<div class="svc main"><img src="img/patio-generadores.jpg" alt="Patio con grupos electrógenos en contenedor" loading="lazy">${ic('bolt',40)}<h3>Arriendo de grupos electrógenos</h3><p>Respaldo eléctrico cuando y donde lo necesite: cortes programados, faenas sin red, eventos o mientras se repara su propio equipo.</p><ul><li>Traslado, instalación y conexión en terreno</li><li>Equipo revisado y probado antes de cada arriendo</li><li>Asistencia técnica durante el periodo de arriendo</li><li>Arriendo por días, semanas o meses</li></ul></div>`+
+ [['truck','Reparaciones en terreno','Diagnóstico y reparación en sus instalaciones, para que el equipo vuelva a operar sin traslados.','tecnico-motor'],
+  ['gear','Reparación de motores diésel','Inyección, refrigeración, lubricación y admisión: reparación con diagnóstico medido.'],
+  ['coil','Alternadores y excitación','Revisión de alternadores, regulador de voltaje (AVR), diodos rotativos y aislación de devanados.'],
+  ['meter','Transferencia automática','Instalación, ajuste y prueba de tableros de transferencia y controladores del grupo.','tablero-electrico'],
+  ['shield','Mantención de grupos electrógenos','Planes preventivos por horas de uso o calendario, con cambio de fluidos, baterías y prueba con carga.']]
+ .map(([k,t,d,im])=>im?`<div class="svc ph"><img src="img/${im}.jpg" alt="" loading="lazy"><div>${ic(k)}<h3>${t}</h3><p>${d}</p></div></div>`:`<div class="svc">${ic(k)}<h3>${t}</h3><p>${d}</p></div>`).join('');
+
+const li=a=>a.map(x=>`<li>${x}</li>`).join('');
+document.getElementById('dcl').innerHTML=li(['Sistemas de inyección y alimentación de combustible','Refrigeración, radiadores y termostatos','Lubricación, filtros y análisis de aceite','Sistema de partida, baterías y motor de arranque']);
+document.getElementById('gnl').innerHTML=li(['Grupos electrógenos estacionarios y móviles','Tableros de transferencia automática y sincronismo','Controladores, alarmas y protecciones del grupo','Pruebas en vacío, con carga y con banco de carga']);
+
+document.getElementById('steps').innerHTML=[
+ ['Levantamiento','Revisión del equipo en sitio, datos de placa y condiciones de operación.'],
+ ['Diagnóstico','Pruebas eléctricas y mecánicas para encontrar la causa de la falla.'],
+ ['Presupuesto','Informe con la causa, el trabajo propuesto y el plazo.'],
+ ['Ejecución','Trabajo en taller o en terreno, con control de calidad en cada etapa.'],
+ ['Pruebas y entrega','Partida, transferencia y prueba con carga, con protocolo de entrega.']]
+ .map(([t,d],i)=>`<div class="step"><div class="dot">${i+1}</div><h3>${t}</h3><p>${d}</p></div>`).join('');
+
+document.getElementById('chips').innerHTML=['Minería','Industria manufacturera','Agroindustria','Construcción','Puertos y transporte','Clínicas y hospitales','Edificios y condominios','Telecomunicaciones','Sector forestal','Pesca y acuicultura'].map(s=>`<span>${s}</span>`).join('');
+
+document.getElementById('why').innerHTML=[
+ ['Ingeniería, no solo taller','Cada intervención parte de un diagnóstico medido y termina con un informe técnico.'],
+ ['Foco en continuidad','Trabajamos exclusivamente en generación de respaldo, motores diésel y transferencia.'],
+ ['Trazabilidad','Informe técnico y pruebas registradas en cada trabajo.'],
+ ['Dirección técnica','Cada proyecto está a cargo de Marcelo Andrades, especialista en generadores y motores diésel.']]
+ .map(([t,d])=>`<div><h3>${t}</h3><p>${d}</p></div>`).join('');
+
+document.getElementById('caps').innerHTML=[
+ ['Estudio de carga y dimensionamiento','Levantamiento de cargas críticas, corrientes de partida de motores y armónicos para definir los kVA reales que necesita el grupo.'],
+ ['Transferencia automática (ATS)','Diseño, ajuste y prueba de la secuencia red–generador: detección de falla, tiempos de partida, retransferencia y enfriamiento.'],
+ ['Sincronismo y paralelismo','Puesta en paralelo de grupos entre sí o con la red, reparto de carga y protecciones asociadas.'],
+ ['Calidad de energía','Medición de tensión, frecuencia, factor de potencia y distorsión armónica antes y después de la intervención.'],
+ ['Pruebas con banco de carga','Ensayos por escalones de carga con registro de parámetros del motor y del alternador, y reporte de resultados.'],
+ ['Monitoreo y mantención predictiva','Seguimiento de horas, alarmas y análisis de aceite para anticipar fallas en lugar de reaccionar a ellas.']]
+ .map(([t,d])=>`<div><b>${t}</b><p>${d}</p></div>`).join('');
+
+document.getElementById('std').innerHTML=[
+ ['shield','Calidad','Cada intervención tiene diagnóstico medido, procedimiento definido y pruebas registradas.',['Protocolo de entrega con mediciones','Repuestos según especificación del fabricante','Trazabilidad de cada equipo intervenido']],
+ ['gear','Conducta y seguridad','Trabajo seguro y transparente con el cliente, en taller y en faena.',['Análisis de riesgos antes de cada trabajo','Bloqueo y etiquetado en intervenciones eléctricas','Presupuestos claros, sin costos ocultos']],
+ ['bolt','Cuidado del medio ambiente','Mantener bien un motor diésel también es reducir su impacto.',['Retiro y disposición autorizada de aceites, filtros y refrigerantes','Control de derrames en cada intervención','Ajuste de combustión para reducir consumo y emisiones']]]
+ .map(([k,t,d,l])=>`<div>${ic(k)}<h3>${t}</h3><p style="color:var(--mute);margin:0">${d}</p><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+
+document.getElementById('faq').innerHTML=[
+ ['¿Cada cuánto se debe mantener un grupo electrógeno?','Depende de las horas de uso y de las indicaciones del fabricante. Un equipo de respaldo que casi no funciona igual necesita revisiones periódicas, porque baterías, combustible y refrigerante se degradan con el tiempo aunque el motor no trabaje.'],
+ ['¿Por qué probar el grupo con carga y no solo en vacío?','Un motor diésel que trabaja siempre sin carga acumula residuos de combustión y no demuestra que puede sostener la potencia requerida. La prueba con carga confirma el comportamiento real ante un corte.'],
+ ['¿Atienden en terreno?','Sí. El diagnóstico, la mantención y la puesta en marcha se pueden hacer en las instalaciones del cliente; las reparaciones mayores se realizan en taller.'],
+ ['¿Qué información necesito para cotizar?','La marca y potencia del equipo (kVA o kW), las horas de uso, la ubicación y una descripción de la falla o del servicio que necesita. Una foto de la placa ayuda mucho.'],
+ ['¿Trabajan con tableros de transferencia automática?','Sí. Revisamos, ajustamos y probamos la transferencia entre red y generador, junto con el controlador y las alarmas del grupo.']]
+ .map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+
+const hdr=document.querySelector('header'),links=[...nav.querySelectorAll('a')];
+const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))},{rootMargin:'-45% 0px -50% 0px'});
+links.forEach(a=>{const t=document.querySelector(a.getAttribute('href'));if(t)io.observe(t)});
+addEventListener('scroll',()=>hdr.classList.toggle('sh',scrollY>8),{passive:true});
+
+for(const id of ['wa','wa2','wa3']){const el=document.getElementById(id);if(el)el.href='https://wa.me/'+WA}
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+mb.addEventListener('click',()=>{const o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+nav.addEventListener('click',e=>{if(e.target.tagName==='A'){nav.classList.remove('open');mb.setAttribute('aria-expanded','false')}});
+
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('f').addEventListener('submit',e=>{
+ e.preventDefault();
+ const v=id=>document.getElementById(id).value.trim();
+ const out=document.getElementById('out');
+ if(!v('n')||!v('m')){out.className='on';out.textContent='Complete su nombre y la descripción de la falla.';return}
+ const txt=`Hola, soy ${v('n')}${v('e')?' de '+v('e'):''}. Equipo: ${v('q')}. ${v('m')}${v('t')?' Teléfono: '+v('t'):''}`;
+ out.className='on';
+ out.innerHTML=`<p style="margin:0 0 10px">Mensaje listo. Ábralo en WhatsApp para enviarlo:</p><p style="margin:0 0 12px;color:var(--mute)">${esc(txt)}</p><a class="btn cu" href="https://wa.me/${WA}?text=${encodeURIComponent(txt)}">Abrir WhatsApp</a>`;
+});
+}
+</script>
+</body>
+</html>
