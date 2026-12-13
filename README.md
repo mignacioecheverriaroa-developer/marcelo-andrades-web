@@ -12,7 +12,7 @@ Sitio estático (HTML + CSS + JS sin dependencias). Para publicarlo basta servir
 - `img/`: fotografías de Unsplash (licencia Unsplash, uso comercial libre)
 
 ## Pendiente antes de publicar
-- Teléfono / WhatsApp real (constante `WA` en el script y textos de contacto)
+- WhatsApp: +56 9 6717 3492 (constante `WA` en el script)
 - Correo, ubicación y horario reales
 
 Desarrollo y creación: AndesCode Chile, empresa de Smart Grid Group.
